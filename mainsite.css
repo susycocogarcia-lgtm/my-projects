@@ -1,0 +1,75 @@
+body {
+    font-family: monospace;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Fixes the bulleted list menu at the top */
+.menu {
+    display: flex;
+    flex-direction: row;
+    gap: 1.5em;
+    background-color: aliceblue;
+    width: 300px;
+    height: 40px;
+    justify-content: center;
+    align-items: center;
+    list-style: none; /* Removes the bullet point */
+    padding: 0;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: rgb(0, 83, 155);
+}
+
+/* Centers the main content area */
+.app {
+    margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Widens the card so .news-box fits cleanly inside */
+.news {
+    width: 260px;
+    min-height: 200px;
+    background-color: aliceblue;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.news-box {
+    width: 100px;
+    border-color:black;
+    height:100%;
+}
+
+/* Pins the footer across the bottom of the screen */
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50px;
+    background-color: rgb(0, 83, 155);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1em;
+}
+
+/* Makes the "about" link inside the blue footer readable */
+footer a {
+    color: aliceblue;
+}
